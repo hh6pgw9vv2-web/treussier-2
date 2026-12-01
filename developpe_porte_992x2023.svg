@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-120 -120 1232.2 2263.0" font-family="monospace">
+<title>Developpe porte 992 x 2023</title>
+<rect x="0" y="0" width="992.2" height="2023" fill="none" stroke="black" stroke-width="0.8"/>
+<line x1="36.2" y1="-12" x2="36.2" y2="2035.0" stroke="red" stroke-width="0.5" stroke-dasharray="14,3,3,3"/>
+<text x="40.2" y="-16" font-size="14" fill="red">PLI 3 axe</text>
+<text x="40.2" y="2053.0" font-size="14" fill="red">36.2 mm du bord gauche</text>
+<line x1="941.6" y1="-12" x2="941.6" y2="2035.0" stroke="red" stroke-width="0.5" stroke-dasharray="14,3,3,3"/>
+<text x="945.6" y="-16" font-size="14" fill="red">PLI 2 axe</text>
+<text x="945.6" y="2053.0" font-size="14" fill="red">941.6 mm du bord gauche</text>
+<line x1="979.0" y1="-12" x2="979.0" y2="2035.0" stroke="red" stroke-width="0.5" stroke-dasharray="14,3,3,3"/>
+<text x="983.0" y="-16" font-size="14" fill="red">PLI 1 axe</text>
+<text x="983.0" y="2053.0" font-size="14" fill="red">979.0 mm du bord gauche</text>
+<line x1="0" y1="2078.0" x2="992.2" y2="2078.0" stroke="black" stroke-width="0.5"/>
+<line x1="0" y1="2071.0" x2="0" y2="2085.0" stroke="black" stroke-width="0.5"/>
+<line x1="992.2" y1="2071.0" x2="992.2" y2="2085.0" stroke="black" stroke-width="0.5"/>
+<text x="456.1" y="2073.0" font-size="18">992</text>
+<line x1="-60" y1="0" x2="-60" y2="2023.0" stroke="black" stroke-width="0.5"/>
+<line x1="-67" y1="0" x2="-53" y2="0" stroke="black" stroke-width="0.5"/>
+<line x1="-67" y1="2023.0" x2="-53" y2="2023.0" stroke="black" stroke-width="0.5"/>
+<text x="-55" y="1011.5" font-size="18" transform="rotate(-90 -55 1011.5)" text-anchor="middle">2023</text>
+<text x="0" y="-70" font-size="16">DEVELOPPE PORTE : 992 x 2023 - ACIER e=2 - MATRICE V12 - r=2 - k=0.40</text>
+<text x="0" y="-92" font-size="16">RETOUR DROIT +15 / CHANT GAUCHE -3 (fin a -3 du plan dos) / 3 PLIS 90 deg vers le dos</text>
+<text x="0" y="-114" font-size="16">ORDRE DE PLIAGE : P2 - P3 - P1 / AXES EN TRAIT MIXTE ROUGE</text>
+</svg>

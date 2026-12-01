@@ -39,11 +39,11 @@ svg2 = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 80 260 70" font-fa
         '<title>Coupe pliee - tole sur porte</title>',
         f'<line x1="{fx}" y1="{fy}" x2="{fx+w9}" y2="{fy}" stroke="black" stroke-width="2"/>',
         f'<line x1="{fx+w9}" y1="{fy}" x2="{fx+w9}" y2="{fy+d41}" stroke="black" stroke-width="2"/>',
-        f'<line x1="{fx+w9}" y1="{fy+d41}" x2="{fx+w9+r15}" y2="{fy+d41}" stroke="black" stroke-width="2"/>',
+        f'<line x1="{fx+w9-2}" y1="{fy+d41}" x2="{fx+w9-2-r15}" y2="{fy+d41}" stroke="black" stroke-width="2"/>',
         f'<line x1="{fx}" y1="{fy}" x2="{fx}" y2="{fy+d38}" stroke="black" stroke-width="2"/>',
         f'<text x="{fx+w9/2-60}" y="{fy-12}" font-size="8">FACE AVANT 909</text>',
         f'<text x="{fx+w9+6}" y="{fy+d41/2}" font-size="8">CHANT DROIT 41</text>',
-        f'<text x="{fx+w9+r15-30}" y="{fy+d41-6}" font-size="8">RETOUR +15 (plan dos)</text>',
+        f'<text x="{fx+w9-80}" y="{fy+d41-10}" font-size="8">RETOUR +15 sur face arrière (vers l interieur)</text>',
         f'<text x="{fx-70}" y="{fy+d38/2}" font-size="8">CHANT GAUCHE 38 (41-3)</text>',
         f'<text x="{fx}" y="{fy+d41+30}" font-size="8">ACIER e = 2 - 3 PLIS 90 deg - r approx 2 (V12)</text>']
 svg2.append('</svg>')

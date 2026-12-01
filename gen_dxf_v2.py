@@ -67,8 +67,8 @@ E.clear()
 line("CONTOUR",0,-38,0,-3);        arc("CONTOUR",3,-3,3,90,180)
 line("CONTOUR",3,0,908,0);         arc("CONTOUR",908,-3,3,0,90)
 line("CONTOUR",911,-3,911,-38);    arc("CONTOUR",908,-38,3,270,360)
-line("CONTOUR",908,-41,926,-41);   line("CONTOUR",926,-41,926,-39)
-line("CONTOUR",926,-39,908,-39);   arc("CONTOUR",908,-38,1,270,360)
+line("CONTOUR",908,-41,896,-41);   line("CONTOUR",896,-41,896,-39)
+line("CONTOUR",896,-39,908,-39);   arc("CONTOUR",908,-38,1,270,360)
 line("CONTOUR",909,-38,909,-3);    arc("CONTOUR",908,-3,1,0,90)
 line("CONTOUR",908,-2,3,-2);       arc("CONTOUR",3,-3,1,90,180)
 line("CONTOUR",2,-3,2,-38);        line("CONTOUR",2,-38,0,-38)
@@ -78,14 +78,15 @@ line("PORTE",2,0,2,-41); line("PORTE",909,0,909,-41)
 # cotes
 dim_h("COTES",0,909,20,0,"909")          # face avant
 dim_v("COTES",0,-41,945,912,"41")        # épaisseur porte
-dim_h("COTES",911,926,-60,-39,"15")      # retour
+dim_h("COTES",896,911,-60,-42,"15")      # retour sur face arriere
 dim_v("COTES",0,-38,-45,-3,"38")         # chant gauche
+dim_v("COTES",-38,-41,-45,-3,"3")        # arret a -3 du plan dos
 # repères
 line("COTES",300,-1,340,6)
 text("COTES",300,6,10,"e = 2")
-text("COTES",60,-50,10,"FIN A -3 DU PLAN DOS")
-text("COTES",930,-52,10,"RETOUR +15 (PLAN DOS)")
-text("COTES",0,45,14,"VUE PLIEE - COUPE HORIZONTALE - ACIER e=2 - MATRICE V12 - r=2 - k=0.40")
+text("COTES",600,-48,10,"FIN A -3 DU PLAN DOS")
+text("COTES",860,-70,10,"RETOUR +15 SUR FACE ARRIERE (VERS L'INTERIEUR)")
+text("COTES",0,45,14,"VUE PLIEE - COUPE HORIZONTALE - ACIER e=2 - MATRICE V12 - r=2 - k=0.40 - RETOUR A DROITE REPLYE SUR LE DOS VERS L INTERIEUR")
 text("COTES",0,62,14,"3 PLIS 90 deg VERS LE DOS - ORDRE : P2 -> P3 -> P1")
-open("/workspace/tolerie/vue_pliee_porte.dxf","w").write(fichier(-120,-90,1010,90))
+open("/workspace/tolerie/vue_pliee_porte.dxf","w").write(fichier(-120,-100,1010,90))
 print("OK")
